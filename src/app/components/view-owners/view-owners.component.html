@@ -1,0 +1,35 @@
+<div class="container">
+  <h2>Shop Owners</h2>
+  
+  <div *ngIf="errorMessage" class="alert alert-danger">
+    {{ errorMessage }}
+  </div>
+
+  <button routerLink="/add-owner" class="btn btn-primary mb-3">Add New Shop Owner</button>
+
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Owner Name</th>
+        <th>Shop Name</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let owner of shopOwners">
+        <td>{{ owner.shopOwnerId }}</td>
+        <td>{{ owner.ownerName }}</td>
+        <td>{{ owner.shopName }}</td>
+        <td>
+          <button (click)="editShopOwner(owner.shopOwnerId)" class="btn btn-sm btn-warning mr-2">Edit</button>
+          <button (click)="deleteShopOwner(owner.shopOwnerId)" class="btn btn-sm btn-danger">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="shopOwners.length === 0" class="text-center">
+    <p>No shop owners found.</p>
+  </div>
+</div>
