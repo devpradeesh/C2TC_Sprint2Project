@@ -1,98 +1,126 @@
-# Shop Owner Management Frontend
+# 🏪 ShopOwner Management System – Angular Frontend
 
-This is an Angular 17+ frontend application for managing shop owners using standalone components. It connects to a Spring Boot backend API.
+This project is the **Angular Frontend** for the ShopOwner Management System developed as part of the **C2TC Sprint 2 Project**.
 
-## Features
+The application provides a user interface to manage Shop Owner details and communicates with the **Spring Boot REST APIs** running on the backend.
 
-- View all shop owners in a table
-- Add a new shop owner using a form
-- Update an existing shop owner
-- Delete a shop owner
-- Uses Angular service to call REST APIs
-- Implements routing between pages
-- Utilizes standalone components architecture
-- Uses FormsModule and HttpClientModule
+---
 
-## Prerequisites
+## 🚀 Tech Stack
 
-- Node.js (version 18 or higher)
-- Angular CLI (install globally with `npm install -g @angular/cli`)
+- Angular
+- TypeScript
+- HTML5 / CSS3
+- Bootstrap
+- REST API Integration
+- Angular CLI
 
-## Installation
+---
 
-1. Make sure you have Node.js installed on your system
-2. Install Angular CLI globally:
-   ```
-   npm install -g @angular/cli
-   ```
-3. Navigate to the project directory:
-   ```
-   cd shop-owner-frontend
-   ```
-4. Install dependencies:
-   ```
-   npm install
-   ```
+## 📁 Project Structure
 
-## Running the Application
+src/app
+┣ components
+┃ ┣ add-owner
+┃ ┣ update-owner
+┃ ┗ view-owners
+┣ models
+┃ ┗ shop-owner.model.ts
+┣ services
+┃ ┗ owner.service.ts
+┣ app-routing.module.ts
+┗ app.module.ts
 
-1. Make sure your Spring Boot backend is running on `http://localhost:8080`
-2. Start the Angular development server:
-   ```
-   ng serve
-   ```
-3. Open your browser and navigate to `http://localhost:4200`
 
-## Backend API Details
+---
 
-The application connects to the backend at `http://localhost:8080/shopowners` with the following endpoints:
+## 🎯 Features
 
-- GET `/shopowners` - Get all shop owners
-- GET `/shopowners/{id}` - Get a specific shop owner by ID
-- POST `/shopowners` - Add a new shop owner
-- PUT `/shopowners/{id}` - Update an existing shop owner
-- DELETE `/shopowners/{id}` - Delete a shop owner
+- Add Shop Owner
+- View All Shop Owners
+- Update Shop Owner Details
+- Delete Shop Owner
+- Connects to Spring Boot Backend APIs
+- Component-based architecture
 
-## Project Structure
+---
 
-```
-src/
-├── app/
-│   ├── components/
-│   │   ├── view-owners/
-│   │   ├── add-owner/
-│   │   └── update-owner/
-│   ├── services/
-│   │   └── owner.service.ts
-│   ├── models/
-│   │   └── shop-owner.model.ts
-│   ├── app.component.ts
-│   └── app-routing.module.ts
-```
+## 🔗 Backend Requirement
 
-## Components
+This frontend connects to the Spring Boot backend running at:
 
-- `ViewOwnersComponent`: Displays all shop owners in a table with edit/delete options (standalone component)
-- `AddOwnerComponent`: Form for adding a new shop owner (standalone component)
-- `UpdateOwnerComponent`: Form for updating an existing shop owner (standalone component)
+http://localhost:8080
 
-## Service
 
-- `OwnerService`: Handles all HTTP requests to the backend API (standalone injectable service)
+⚠️ Make sure the backend server is running before starting the Angular app.
 
-## Models
+---
 
-- `ShopOwner`: Interface defining the shop owner entity with properties:
-  - `shopOwnerId`: number
-  - `ownerName`: string
-  - `shopName`: string
+## 🛠️ Tools Used
 
-## Architecture Changes for Angular 17+
+- VS Code
+- Angular CLI
+- Postman (API Testing)
+- Git & GitHub
 
-- Removed NgModule-based architecture
-- Converted all components to standalone components with `standalone: true`
-- Used `bootstrapApplication` in main.ts instead of `platformBrowserDynamic().bootstrapModule()`
-- Added imports array to each component with required directives/pipes
-- Updated routing to use standalone bootstrapping with providers
-- Updated dependencies to Angular 17+
-- Updated TypeScript and zone.js versions
+---
+
+## ▶️ How to Run the Project
+
+### 1️⃣ Install Node.js
+Download and install from: https://nodejs.org
+
+### 2️⃣ Install Angular CLI
+
+```bash
+npm install -g @angular/cli
+3️⃣ Open project folder
+cd ShopOwner Frontend
+4️⃣ Install dependencies
+npm install
+5️⃣ Run the project
+ng serve
+6️⃣ Open in browser
+http://localhost:4200
+🧠 Concepts Covered
+Angular Components
+
+Services & Dependency Injection
+
+HTTP Client for REST API calls
+
+Routing
+
+Two-way Data Binding
+
+MVC Architecture
+
+🧪 API Testing
+APIs were tested using Postman before integrating with Angular frontend.
+
+Example API used:
+
+GET http://localhost:8080/owners
+POST http://localhost:8080/owners
+PUT http://localhost:8080/owners/{id}
+DELETE http://localhost:8080/owners/{id}
+🚧 Future Enhancements
+Authentication & Login
+
+Form Validation
+
+UI Enhancements
+
+Deployment to Cloud
+
+👨‍💻 Developed By
+Dev Pradeesh
+B.Tech Artificial Intelligence and Data Science
+
+📜 Project Purpose
+This project demonstrates the integration of an Angular Frontend with a Spring Boot Backend using RESTful services as part of C2TC training.
+
+
+Commit it ✅  
+Your repo will look **industry-level clean**.
+::contentReference[oaicite:0]{index=0}
